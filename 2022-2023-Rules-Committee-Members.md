@@ -1,5 +1,3 @@
-Current members of the Rules Committee:
-
 CHAIR: Josiah Leinbach - Great Lakes District
 
 Kristen Climenhaga - Western Canada District
