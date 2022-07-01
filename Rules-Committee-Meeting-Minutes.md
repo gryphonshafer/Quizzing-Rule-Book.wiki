@@ -1,0 +1,1 @@
+[3-20-2022 Meeting](https://github.com/gryphonshafer/Quizzing-Rule-Book/wiki/files/Minutes_3-20-2022.pdf)
