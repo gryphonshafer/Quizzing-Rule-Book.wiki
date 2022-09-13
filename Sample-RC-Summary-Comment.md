@@ -6,15 +6,13 @@ Note that for issues which are approved, we should refrain from posting a summar
 
 On behalf of the Rules Committee:
 
-During our meeting on [03/20/2022], the Rules Committee voted [6-0] to approve the change detailed below. This means that a "pull request" has been made - in other words, a change has been officially proposed and voted on by the Rules Committee, and will be given a final vote in 3 months. For the next 3 months, please view and comment on the pull request by following this link: [LINK TO PULL REQUEST]
+During our meeting on [03/20/2022], the Rules Committee voted [6-0] to approve the change detailed below. This means that a "pull request" has been made - in other words, a change has been officially proposed and voted on by the Rules Committee, and will be given a final vote in 3 months.
 
 [Explain what was changed with a comparison of original rulebook text to the changed rulebook text]
 
 [Explain why we approved it. Don't rehash arguments, say something like "we found this particular argument persuasive" - whatever succinctly communicates our discussion and decision]
 
 For more information on the rulebook Change Management Process, please visit: https://github.com/gryphonshafer/Quizzing-Rule-Book/blob/master/content/rule_book/change_management.md
-
-For the minutes of this particular meeting, please visit: [LINK TO MINUTES]
 
 # TEMPLATE FOR KEEPING AN ISSUE IN DISCUSSION:
 
@@ -25,8 +23,6 @@ During our meeting on [03/20/2022], the Rules Committee voted [6-0] to keep this
 [Brief explanation why we thought the issue needs more discussion. In particular, a common reason for keeping in discussion will be that we think a rule has merit, but it has yet to be worded in a way that satisfies us.]
 
 For more information on the rulebook Change Management Process, please visit: https://github.com/gryphonshafer/Quizzing-Rule-Book/blob/master/content/rule_book/change_management.md
-
-For the minutes of this particular meeting, please visit: [LINK TO MINUTES]
 
 # TEMPLATE FOR CLOSING AN ISSUE:
 
@@ -39,5 +35,3 @@ During our meeting on [03/20/2022], the Rules Committee voted [6-0] to close thi
 Please note that the closing of an issue doesn't mean the issue cannot be raised again in the future.
 
 For more information on the rulebook Change Management Process, please visit: https://github.com/gryphonshafer/Quizzing-Rule-Book/blob/master/content/rule_book/change_management.md
-
-For the minutes of this particular meeting, please visit: [LINK TO MINUTES]
