@@ -7,3 +7,5 @@
 [9-11-2022 Meeting](https://github.com/gryphonshafer/Quizzing-Rule-Book/wiki/files/Minutes_09-11-2022.pdf)
 
 [11-6-2022 Meeting](https://github.com/gryphonshafer/Quizzing-Rule-Book/wiki/files/Minutes_11-06-2022.pdf)
+
+[1-07-2023 Meeting](https://github.com/gryphonshafer/Quizzing-Rule-Book/wiki/files/Minutes_01-07-2023.pdf)
